@@ -1,4 +1,8 @@
-﻿# 安装本 skill 到 DSH 用户 skills 目录
+﻿# DEPRECATED (v2.0.0) — 保留供 Windows 兼容与历史参考。
+# 新用法：./install.sh [--target DIR] [--copy] [--force]
+# 注意：本脚本遇到同名目录会直接 Remove-Item -Recurse -Force（无备份），
+#       install.sh 会先备份为 <name>.bak.<timestamp> 再替换。
+# 安装本 skill 到 DSH 用户 skills 目录
 $ErrorActionPreference = 'Stop'
 $here = $PSScriptRoot
 $dshHome = $env:DSH_HOME

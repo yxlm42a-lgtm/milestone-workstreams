@@ -1,4 +1,7 @@
-﻿#requires -Version 5.1
+﻿# DEPRECATED (v2.0.0) — 保留供 Windows 兼容与历史参考。
+# 新用法：python3 scripts/apply_mod.py <模块> --root DIR [--dry-run] [--no-backup]
+# v1.x 无备份且不校验路径；v2 默认备份并做 symlink 越界防护。
+#requires -Version 5.1
 <#
 .SYNOPSIS
   把某个里程碑模块的源码同步到上游源码树。
