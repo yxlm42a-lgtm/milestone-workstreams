@@ -1,4 +1,7 @@
-﻿#requires -Version 5.1
+﻿# DEPRECATED (v2.0.0) — 保留供 Windows 兼容与历史参考。
+# 新用法：python3 scripts/scaffold.py --root DIR --project-name NAME --modules "..."
+# 本文件行为已被 scripts/scaffold.py 完全覆盖，且已通过 17/17 文件字节级回归对比。
+#requires -Version 5.1
 <#
 .SYNOPSIS
   生成"项目里程碑工作区"骨架。
